@@ -1,0 +1,40 @@
+# PQ outreach: ENS DAO / root keyholders
+
+**Stakeholder group:** Identity & credentials  
+**Outreach phase:** 3 Contract & precompile fixes  
+**Outreach org:** EF AL
+
+**Before you start:** record the call (ask permission first) and keep it conversational. Skip anything that doesn't fit. Submit the post-call form with the transcript straight after the call.
+
+## Opening
+
+Thanks for the time. [personal intro] I'm reaching out as part of an ecosystem-wide effort on the post-quantum, post-AI (PQAI) migration. We're working with the Ethereum Foundation, EthLabs, Project11 and others to understand where parties like you are, what constraints you have, and how best to involve you in the different phases, such as giving feedback on PQ schemes. This is an intro: about 30 minutes, no prep needed. Is it OK to record and transcribe this, and to share the transcript with the organisations running this outreach? Can we name you, or should your answers stay anonymous?
+
+**Context (if they need it).** The EF's PQAI series (post-quantum, post-AI) proposes hash-based signatures over Keccak for L1, with December 2028 floated as a target and 2029 as the EF's internal deadline, pending a timeline review in January. On 30 Nov the CIRG said a new quantum lattice attack doesn't practically threaten ML-DSA/ML-KEM, but recommended hybrids and crypto-agility. AI is speeding up both bug-finding and cryptanalysis, which is why timelines are tightening.
+
+## Questions
+
+1. Where are you today on post-quantum? Who owns it, and what have you looked at so far? <!-- code: Master Q1 -->
+2. Walk me through where your product relies on elliptic-curve cryptography today (signing, permits, passkeys, encryption, proofs), and roughly how much value or how many users sit behind it. <!-- code: Master Q2 -->
+3. If you had to move to a new signature scheme, what would it take, what's in the way, and what timeline is realistic once the protocol supports it? Any leaning between hash-based, lattice or hybrid schemes? <!-- code: Master Q3 -->
+4. Has AI-assisted auditing or cryptanalysis changed how you think about your security or timelines? **[TO REVIEW] TODO: recommended AI auditing and cryptanalysis tools, once benchmarked.** <!-- code: Master Q4 -->
+5. Who do you depend on to move, who depends on you, and how would you like to be involved from here? <!-- code: Master Q5 -->
+
+**PQ only or PQ + Frames** (skip if they don't hold accounts or build wallets or apps). Read both pitches, alternating which comes first from call to call.
+
+**[TO REVIEW] Proposition A, PQ only.** Your accounts get a post-quantum signer and a migration path, and nothing else changes. Same transaction format, same integrations, same UX. It's a security upgrade you do once, ideally before you need it.
+
+**[TO REVIEW] Proposition B, PQ + Frames.** You move accounts to frame transactions (EIP-8141) and get the post-quantum signer in the same migration. Frames let an account define its own validation, so you also get native gas sponsorship, batching, session keys and spending policies without bundlers. It's a bigger change, but one migration covers both security and account features.
+
+6. How would each of these land for you? Which would you realistically do in the next year or two, and why? <!-- code: Master Q6 -->
+7. What would need to be true for you to start, and who would need to sign off? <!-- code: Master Q7 -->
+
+**About your organisation**
+
+8. How are your credentials, attestations or records signed and checked, and how long do they stay valid? <!-- code: Identity & credentials Q1 -->
+9. What would re-issuing, re-signing or revoking them under a new scheme involve? <!-- code: Identity & credentials Q2 -->
+10. Do your verifiers rely on pairing-based proofs or BN254/BLS precompiles? <!-- code: Identity & credentials Q3 -->
+
+## Close
+
+What should we have asked that we didn't? We'll share a short summary of what we hear across groups, and invite you to the feedback rounds before scheme decisions are frozen. Who should be our contact for those feedback rounds?
