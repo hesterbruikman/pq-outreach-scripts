@@ -20,19 +20,18 @@ Thanks for the time. [personal intro] I'm reaching out as part of an ecosystem-w
 4. Has AI-assisted auditing or cryptanalysis changed how you think about your security or timelines? **[TO REVIEW] TODO: recommended AI auditing and cryptanalysis tools, once benchmarked.** <!-- code: Master Q4 -->
 5. Who do you depend on to move, who depends on you, and how would you like to be involved from here? <!-- code: Master Q5 -->
 
-**PQ only or PQ + Frames** (skip if they don't hold accounts or build wallets or apps). Read both pitches, alternating which comes first from call to call.
+**PQ only or PQ + Frames.** Read both pitches, alternating which comes first from call to call.
 
 **[TO REVIEW] Proposition A, PQ only.** Your accounts get a post-quantum signer and a migration path, and nothing else changes. Same transaction format, same integrations, same UX. It's a security upgrade you do once, ideally before you need it.
 
 **[TO REVIEW] Proposition B, PQ + Frames.** You move accounts to frame transactions (EIP-8141) and get the post-quantum signer in the same migration. Frames let an account define its own validation, so you also get native gas sponsorship, batching, session keys and spending policies without bundlers. It's a bigger change, but one migration covers both security and account features.
 
-6. How would each of these land for you? Which would you realistically do in the next year or two, and why? <!-- code: Master Q6 -->
-7. What would need to be true for you to start, and who would need to sign off? <!-- code: Master Q7 -->
+6. What risks or gaps do you see in each of these? <!-- code: Master Q6 reasons -->
 
 **About your organisation**
 
-8. Could you help map which accounts and contracts still rely on pre-quantum cryptography, and track readiness publicly? <!-- code: Data & analytics Q1 -->
-9. What data or access would you need to do that well? <!-- code: Data & analytics Q2 -->
+7. Could you help map which accounts and contracts still rely on pre-quantum cryptography, and track readiness publicly? <!-- code: Data & analytics Q1 -->
+8. What data or access would you need to do that well? <!-- code: Data & analytics Q2 -->
 
 ## Close
 

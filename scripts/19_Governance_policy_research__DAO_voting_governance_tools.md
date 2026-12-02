@@ -20,21 +20,12 @@ Thanks for the time. [personal intro] I'm reaching out as part of an ecosystem-w
 4. Has AI-assisted auditing or cryptanalysis changed how you think about your security or timelines? **[TO REVIEW] TODO: recommended AI auditing and cryptanalysis tools, once benchmarked.** <!-- code: Master Q4 -->
 5. Who do you depend on to move, who depends on you, and how would you like to be involved from here? <!-- code: Master Q5 -->
 
-**PQ only or PQ + Frames** (skip if they don't hold accounts or build wallets or apps). Read both pitches, alternating which comes first from call to call.
-
-**[TO REVIEW] Proposition A, PQ only.** Your accounts get a post-quantum signer and a migration path, and nothing else changes. Same transaction format, same integrations, same UX. It's a security upgrade you do once, ideally before you need it.
-
-**[TO REVIEW] Proposition B, PQ + Frames.** You move accounts to frame transactions (EIP-8141) and get the post-quantum signer in the same migration. Frames let an account define its own validation, so you also get native gas sponsorship, batching, session keys and spending policies without bundlers. It's a bigger change, but one migration covers both security and account features.
-
-6. How would each of these land for you? Which would you realistically do in the next year or two, and why? <!-- code: Master Q6 -->
-7. What would need to be true for you to start, and who would need to sign off? <!-- code: Master Q7 -->
-
 **About your organisation** (mixed group: ask what fits the organisation and skip the rest.)
 
-8. Which privileged keys or signers does your organisation or community rely on, and how quickly could governance rotate them? <!-- code: Governance, policy & research Q1 -->
-9. How should a deadline for un-migrated or dormant accounts work for the community to see it as legitimate? <!-- code: Governance, policy & research Q2 -->
-10. Are clients or regulators pushing on post-quantum, and where would liability sit if migration lags? <!-- code: Governance, policy & research Q3 -->
-11. How do you see the hash-based scheme choice, and where would you look for weaknesses first? <!-- code: Governance, policy & research Q4 -->
+6. Which privileged keys or signers does your organisation or community rely on, and how quickly could governance rotate them? <!-- code: Governance, policy & research Q1 -->
+7. How should a deadline for un-migrated or dormant accounts work for the community to see it as legitimate? <!-- code: Governance, policy & research Q2 -->
+8. Are clients or regulators pushing on post-quantum, and where would liability sit if migration lags? <!-- code: Governance, policy & research Q3 -->
+9. How do you see the hash-based scheme choice, and where would you look for weaknesses first? <!-- code: Governance, policy & research Q4 -->
 
 ## Close
 

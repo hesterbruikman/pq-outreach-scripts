@@ -20,7 +20,7 @@ Thanks for the time. [personal intro] I'm reaching out as part of an ecosystem-w
 4. Has AI-assisted auditing or cryptanalysis changed how you think about your security or timelines? **[TO REVIEW] TODO: recommended AI auditing and cryptanalysis tools, once benchmarked.** <!-- code: Master Q4 -->
 5. Who do you depend on to move, who depends on you, and how would you like to be involved from here? <!-- code: Master Q5 -->
 
-**PQ only or PQ + Frames** (skip if they don't hold accounts or build wallets or apps). Read both pitches, alternating which comes first from call to call.
+**PQ only or PQ + Frames.** Read both pitches, alternating which comes first from call to call.
 
 **[TO REVIEW] Proposition A, PQ only.** Your accounts get a post-quantum signer and a migration path, and nothing else changes. Same transaction format, same integrations, same UX. It's a security upgrade you do once, ideally before you need it.
 

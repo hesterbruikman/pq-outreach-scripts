@@ -20,20 +20,11 @@ Thanks for the time. [personal intro] I'm reaching out as part of an ecosystem-w
 4. Has AI-assisted auditing or cryptanalysis changed how you think about your security or timelines? **[TO REVIEW] TODO: recommended AI auditing and cryptanalysis tools, once benchmarked.** <!-- code: Master Q4 -->
 5. Who do you depend on to move, who depends on you, and how would you like to be involved from here? <!-- code: Master Q5 -->
 
-**PQ only or PQ + Frames** (skip if they don't hold accounts or build wallets or apps). Read both pitches, alternating which comes first from call to call.
-
-**[TO REVIEW] Proposition A, PQ only.** Your accounts get a post-quantum signer and a migration path, and nothing else changes. Same transaction format, same integrations, same UX. It's a security upgrade you do once, ideally before you need it.
-
-**[TO REVIEW] Proposition B, PQ + Frames.** You move accounts to frame transactions (EIP-8141) and get the post-quantum signer in the same migration. Frames let an account define its own validation, so you also get native gas sponsorship, batching, session keys and spending policies without bundlers. It's a bigger change, but one migration covers both security and account features.
-
-6. How would each of these land for you? Which would you realistically do in the next year or two, and why? <!-- code: Master Q6 -->
-7. What would need to be true for you to start, and who would need to sign off? <!-- code: Master Q7 -->
-
 **About your organisation**
 
-8. Which signed messages does your protocol or app accept (permits, orders, votes, oracle reports), and how are they verified? <!-- code: DeFi & apps Q1 -->
-9. What would it take to support post-quantum signatures there, or retire ECDSA-only ones, and how much value sits behind them? <!-- code: DeFi & apps Q2 -->
-10. Which admin or upgrade keys control your contracts, and how quickly could you rotate them? <!-- code: DeFi & apps Q3 -->
+6. Which signed messages does your protocol or app accept (permits, orders, votes, oracle reports), and how are they verified? <!-- code: DeFi & apps Q1 -->
+7. What would it take to support post-quantum signatures there, or retire ECDSA-only ones, and how much value sits behind them? <!-- code: DeFi & apps Q2 -->
+8. Which admin or upgrade keys control your contracts, and how quickly could you rotate them? <!-- code: DeFi & apps Q3 -->
 
 ## Close
 
