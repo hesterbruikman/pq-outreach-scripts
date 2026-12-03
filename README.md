@@ -1,6 +1,6 @@
 # PQ outreach interview scripts
 
-One script per stakeholder type, numbered to match the rows of the stakeholder taxonomy. Each script combines the master questions with the questions for that stakeholder group. Record the call, keep it conversational, skip what doesn't fit, and submit the post-call form with the transcript.
+One script per stakeholder type, numbered to match the rows of the stakeholder taxonomy. Each script combines the master questions with the questions for that stakeholder group. Record the call, keep it conversational, skip what doesn't fit, then send the transcript as a .txt file to the outreach coordinator over Signal and submit the post-call form with the file name.
 
 | Row | Stakeholder group | Stakeholder type | Outreach phase | Script |
 | --- | --- | --- | --- | --- |

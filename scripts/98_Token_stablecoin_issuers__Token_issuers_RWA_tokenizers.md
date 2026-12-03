@@ -3,7 +3,7 @@
 **Stakeholder group:** Token & stablecoin issuers  
 **Outreach phase:** 3 Contract & precompile fixes
 
-**Before you start:** record the call (ask permission first) and keep it conversational. Skip anything that doesn't fit. Submit the post-call form with the transcript straight after the call.
+**Before you start:** record the call (ask permission first) and keep it conversational. Skip anything that doesn't fit.
 
 ## Opening
 
@@ -36,3 +36,9 @@ Thanks for the time. [personal intro] I'm reaching out as part of an ecosystem-w
 ## Close
 
 What should we have asked that we didn't? We'll share a short summary of what we hear across groups, and invite you to the feedback rounds before scheme decisions are frozen. Who should be our contact for those feedback rounds?
+
+## After the call
+
+1. Export the transcript as a .txt file named "<Organisation> <YYYY-MM-DD>.txt".
+2. Send it to the outreach coordinator over Signal. Don't upload or link it anywhere else.
+3. Submit the post-call form, with the file name.
