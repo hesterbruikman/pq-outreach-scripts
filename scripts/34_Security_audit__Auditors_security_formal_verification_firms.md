@@ -26,7 +26,7 @@ Thanks for the time. [personal intro] I'm reaching out as part of an ecosystem-w
 
 **[TO REVIEW] Proposition B, PQ + Frames.** You move accounts to frame transactions (EIP-8141) and get the post-quantum signer in the same migration. Frames let an account define its own validation, so you also get native gas sponsorship, batching, session keys and spending policies without bundlers. It's a bigger change, but one migration covers both security and account features.
 
-6. What risks or gaps do you see in each of these? <!-- code: Master Q6 reasons -->
+6. What risks or gaps do you see in each of these? <!-- code: Master Q6 risks -->
 
 **About your organisation**
 
